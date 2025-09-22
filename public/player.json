@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Virat Kohli",
+    "player_country": "India",
+    "playing_role": "Batsman",
+    "rating": 9.2,
+    "price": 2000000
+  },
+  {
+    "id": 2,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Jasprit Bumrah",
+    "player_country": "India",
+    "playing_role": "Bowler",
+    "rating": 8.8,
+    "price": 1800000
+  },
+  {
+    "id": 3,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Babar Azam",
+    "player_country": "Pakistan",
+    "playing_role": "Batsman",
+    "rating": 9.1,
+    "price": 1900000
+  },
+  {
+    "id": 4,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Steve Smith",
+    "player_country": "Australia",
+    "playing_role": "Batsman",
+    "rating": 8.9,
+    "price": 1750000
+  },
+  {
+    "id": 5,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Ben Stokes",
+    "player_country": "England",
+    "playing_role": "All-rounder",
+    "rating": 8.7,
+    "price": 2100000
+  },
+  {
+    "id": 6,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Kane Williamson",
+    "player_country": "New Zealand",
+    "playing_role": "Batsman",
+    "rating": 8.5,
+    "price": 1600000
+  },
+  {
+    "id": 7,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 8.6,
+    "price": 1500000
+  },
+  {
+    "id": 8,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Quinton de Kock",
+    "player_country": "South Africa",
+    "playing_role": "Wicketkeeper-Batsman",
+    "rating": 8.4,
+    "price": 1400000
+  },
+  {
+    "id": 9,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8.3,
+    "price": 1300000
+  },
+  {
+    "id": 10,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Pat Cummins",
+    "player_country": "Australia",
+    "playing_role": "Bowler",
+    "rating": 8.2,
+    "price": 1700000
+  },
+  {
+    "id": 11,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Joe Root",
+    "player_country": "England",
+    "playing_role": "Batsman",
+    "rating": 8.1,
+    "price": 1250000
+  },
+  {
+    "id": 12,
+    "player_image": "https://i.ibb.co.com/ch2Myyb6/Lionel-Mess.webp",
+    "player_name": "Rohit Sharma",
+    "player_country": "India",
+    "playing_role": "Batsman",
+    "rating": 9.0,
+    "price": 1950000
+  }
+]
