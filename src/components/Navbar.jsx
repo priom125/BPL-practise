@@ -1,7 +1,7 @@
 import navImg from "../assets/logo.png";
 import dollarImg from "../assets/Currency.png";
 
-function Navbar() {
+function Navbar({availableBalance}) {
   return (
     <div>
         <div className="navbar max-w-[1200px] mx-auto my-5">
@@ -10,12 +10,12 @@ function Navbar() {
             <img src={navImg} alt="" />
           </a>
         </div>
-        <div className="flex items-center">
-          <button className="btn btn-square btn-ghost">
-            <span>600000000</span>
+        <div className="flex items-center gap-1.5">
+          
+            <span>{availableBalance}</span>
             <span>coin</span>
             <img src={dollarImg} alt="" />
-          </button>
+          
         </div>
       </div>
     </div>

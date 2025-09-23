@@ -1,6 +1,20 @@
-import React from "react";
+import React, { useState } from "react";
 
-function AvailableCard({ player }) {
+function AvailableCard({ player,setAvailableBalance,availableBalance,setPurchasePlayer,purchasePlayer}) {
+  const [isSelected, setIssected] = useState(false);
+
+  const handleSelected = (player) => {
+    if (availableBalance>=player.price) {
+        setIssected(true);
+    setAvailableBalance(availableBalance - player.price);
+    const newPurchasePlayer = [...purchasePlayer, player];
+    setPurchasePlayer(newPurchasePlayer);
+    return;
+    }else{
+        alert("You don't have enough balance");
+        return;
+    }
+  };
   return (
           <div className="gap-4 mx-auto my-4 w-[1200px]">
       <div className="card bg-base-100 w-96 shadow-sm ">
@@ -24,7 +38,7 @@ function AvailableCard({ player }) {
          </div>
           <div className="flex justify-between">
             <p>{player.price}</p>
-            <button className="btn">Choose Player</button>
+            <button className="btn" disabled={isSelected} onClick={()=>{handleSelected(player)}}>{isSelected===true?"Selected":"Choose Player"}</button>
          </div>
         </div>
       </div>
